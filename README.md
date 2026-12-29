@@ -1,6 +1,6 @@
 # Vandyck Lai Kai Yong, a story in ink
 
-My career as seven chapters of living ink, drawn with three.js.
+My career as six chapters of living ink, drawn with three.js.
 
 **Read it:** https://vandycklai.github.io
 
